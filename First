@@ -1,3 +1,4 @@
+
 list1=[5,6,7,4,3]
 a=min(or)len(list)
 print(a)
